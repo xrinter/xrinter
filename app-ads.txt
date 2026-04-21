@@ -1,0 +1,18 @@
+# XRINTER app-ads.txt
+# Authorized Digital Sellers for Beijing Xinrui International Culture Media Co., Ltd.
+
+google.com, pub-7290145618241038, DIRECT, f08c47fec0942fa0
+facebook.com, 1877f28800115, DIRECT, c2ce719856a110
+unity3d.com, 2309115, DIRECT, f08c47fec0942fa0
+ironsrc.com, 85110, DIRECT, 5214
+applovin.com, 20385, DIRECT, f08c47fec0942fa0
+inmobi.com, 4d8d85f523, DIRECT, f08c47fec0942fa0
+chartboost.com, 5f4e, DIRECT, f08c47fec0942fa0
+vungle.com, 60a5, DIRECT, f08c47fec0942fa0
+mintegral.com, 1152, DIRECT, f08c47fec0942fa0
+pangle.io, 2011, DIRECT, f08c47fec0942fa0
+adcolony.com, 1877, DIRECT, f08c47fec0942fa0
+fyber.com, 9011, DIRECT, f08c47fec0942fa0
+ogury.com, 1038, DIRECT, f08c47fec0942fa0
+criteo.com, 5618, DIRECT, f08c47fec0942fa0
+pubmatic.com, 2410, DIRECT, f08c47fec0942fa0

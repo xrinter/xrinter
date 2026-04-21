@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beijing Xinrui International Culture Media Co., Ltd. (XRINTER) - Premier global mobile application and game services provider. Specializing in R&D, Operations, and Business Growth.">
+    <meta name="keywords" content="XRINTER, Mobile Games, App Development, Global Operations, Ad Monetization, Success Stories, Tech Stack">
+    <title>Xinrui International | Global Mobile Innovation Leader</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Home Specific Styles */
+        .metrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 50px 0; text-align: center; }
+        .metric-item { padding: 30px; background: var(--fb-white); border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+        .metric-item .number { font-size: 42px; font-weight: 800; color: var(--fb-blue); display: block; }
+        .metric-item .label { color: var(--fb-secondary-text); font-weight: 600; text-transform: uppercase; font-size: 13px; margin-top: 10px; }
+
+        .case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .case-card { background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--fb-gray); transition: transform 0.3s; }
+        .case-card:hover { transform: translateY(-5px); }
+        .case-img { height: 200px; background: var(--fb-bg); display: flex; align-items: center; justify-content: center; position: relative; }
+        .case-img::after { content: 'Success Case'; position: absolute; top: 10px; right: 10px; background: var(--fb-blue); color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+        .case-info { padding: 25px; }
+        .case-info h4 { font-size: 20px; margin-bottom: 10px; }
+        .case-tags { display: flex; gap: 8px; margin-bottom: 15px; }
+        .tag { background: #e7f3ff; color: var(--fb-blue); padding: 2px 10px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+
+        .partner-wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin: 40px 0; opacity: 0.7; }
+        .partner-logo { width: 120px; height: 50px; background: #eee; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #999; filter: grayscale(1); transition: 0.3s; }
+        .partner-logo:hover { filter: grayscale(0); opacity: 1; }
+
+        .cta-footer { background: linear-gradient(135deg, var(--fb-blue) 0%, #0056b3 100%); color: white; padding: 80px 20px; text-align: center; border-radius: 16px; margin: 60px 0; }
+        .cta-footer h2 { color: white; font-size: 36px; margin-bottom: 20px; }
+        .cta-footer p { font-size: 18px; margin-bottom: 30px; opacity: 0.9; }
+
+        @media (max-width: 768px) { .metrics-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="svg/logo.svg" alt="XRINTER Logo">
+            <span class="brand-name">XRINTER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="business.html">Business</a>
+            <a href="team.html">Team</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Driving Global Mobile Growth</h1>
+            <p>We provide full-lifecycle technical and operational expertise to scale your mobile products across the world's most competitive markets.</p>
+            <div class="hero-btns">
+                <a href="business.html" class="btn-primary">View Solutions</a>
+                <a href="contact.html" class="btn-secondary">Start a Project</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Key Metrics Block (P0) -->
+        <section id="metrics" style="background: none; box-shadow: none; padding: 0;">
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <span class="number">100M+</span>
+                    <span class="label">Total Installs</span>
+                </div>
+                <div class="metric-item">
+                    <span class="number">15M+</span>
+                    <span class="label">Monthly Active Users</span>
+                </div>
+                <div class="metric-item">
+                    <span class="number">150+</span>
+                    <span class="label">Countries Covered</span>
+                </div>
+                <div class="metric-item">
+                    <span class="number">50+</span>
+                    <span class="label">Global Hit Projects</span>
+                </div>
+                <div class="metric-item">
+                    <span class="number">45%</span>
+                    <span class="label">Avg. D1 Retention</span>
+                </div>
+                <div class="metric-item">
+                    <span class="number">24/7</span>
+                    <span class="label">Live Ops Support</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories (P0) -->
+        <section id="success-stories">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="case-grid">
+                <div class="case-card">
+                    <div class="case-img"><img src="svg/icon-rd.svg" width="80"></div>
+                    <div class="case-info">
+                        <div class="case-tags"><span class="tag">RPG</span><span class="tag">Global Scaling</span></div>
+                        <h4>Project: Legends of Valor</h4>
+                        <p>Reached Top 10 Grossing in 25 countries. Scaled from 0 to 10M DAU within 6 months through our automated growth engine.</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-img"><img src="svg/icon-ops.svg" width="80"></div>
+                    <div class="case-info">
+                        <div class="case-tags"><span class="tag">Utility</span><span class="tag">Ad Optimization</span></div>
+                        <h4>Project: Smart Clean Pro</h4>
+                        <p>Optimized ad-stack integration led to a 120% increase in eCPM. Successfully scaled across Tier-3 markets with localized ops.</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-img"><img src="svg/icon-business.svg" width="80"></div>
+                    <div class="case-info">
+                        <div class="case-tags"><span class="tag">Social</span><span class="tag">Tech R&D</span></div>
+                        <h4>Project: LinkUp Global</h4>
+                        <p>Custom-built real-time communication architecture supporting 1M+ concurrent voice rooms with ultra-low latency.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Stack (P0) -->
+        <section id="tech-stack">
+            <div class="section-header">
+                <h2>Technology Stack</h2>
+                <div class="divider"></div>
+            </div>
+            <p style="text-align: center; color: var(--fb-secondary-text); margin-bottom: 30px;">We utilize enterprise-grade technologies to ensure stability and performance.</p>
+            <div class="tech-stack" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center;">
+                <div class="card"><strong>Development</strong><p>Unity, Flutter, React Native, Go, C++</p></div>
+                <div class="card"><strong>Backend</strong><p>Node.js, Python, PostgreSQL, Redis</p></div>
+                <div class="card"><strong>Cloud</strong><p>AWS, Google Cloud, Azure, Cloudflare</p></div>
+                <div class="card"><strong>Analytics</strong><p>Firebase, AppsFlyer, Amplitude, BI Engine</p></div>
+            </div>
+        </section>
+
+        <!-- Partner Wall (P1) -->
+        <section id="partners">
+            <div class="section-header">
+                <h2>Our Ecosystem Partners</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="partner-wall">
+                <div class="partner-logo">Google</div>
+                <div class="partner-logo">Apple</div>
+                <div class="partner-logo">Meta</div>
+                <div class="partner-logo">Amazon</div>
+                <div class="partner-logo">Unity</div>
+                <div class="partner-logo">AppLovin</div>
+                <div class="partner-logo">ByteDance</div>
+                <div class="partner-logo">Huawei</div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA (P2) -->
+        <div class="cta-footer">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Join over 50+ successful partners and scale your mobile product globally.</p>
+            <a href="contact.html" class="btn-primary" style="background: white; color: var(--fb-blue); padding: 15px 40px; font-size: 18px;">Get Free Strategy Audit</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column main-info">
+                <img src="svg/logo.svg" alt="Logo" width="40">
+                <p>Beijing Xinrui International Culture Media Co., Ltd.</p>
+                <p class="address">No. 2, Block G, No. 01-18, No. 1 Road, Liqiao Town, Shunyi District, Beijing</p>
+            </div>
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="business.html">Business</a>
+                <a href="team.html">Team</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <p>gaosijia@xrinter.com</p>
+                <p>support@xrinter.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023-2026 Beijing Xinrui International Culture Media Co., Ltd. | All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
